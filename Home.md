@@ -14,7 +14,7 @@ Team meets to discuss ideas and direction for project
 Project proposal describing plans to create vigenere cipher program is submitted
 
 https://paper.dropbox.com/doc/MTH-312-Semester-Project-Proposal-5P7lScp4NChGQLZJHaiL5
-## March 12
+## March 12th
 Source code for vigenere cipher program is in the beginning stages of development
 
 Gloire is responsible for the GUI
