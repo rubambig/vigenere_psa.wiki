@@ -11,14 +11,13 @@ Team is assembled
 ## February 20th
 Team meets to discuss ideas and direction for project
 ## February 26th
-Project proposal describing plans to create vigenere cipher program is submitted
+Project proposal describing plans to create vigenere cipher program is submitted [here](https://github.com/rubambig/vigenere_psa/blob/master/docs/MTH-312-Semester-Project-Proposal.pdf) 
 
-https://paper.dropbox.com/doc/MTH-312-Semester-Project-Proposal-5P7lScp4NChGQLZJHaiL5
 ## March 12th
 Source code for vigenere cipher program is in the beginning stages of development
 
 Gloire is responsible for the GUI
 
-Colin is responsible for the engine 
+Colin is responsible for the engine/model
 
-Wesley is responsible bridging the gap between the engine and the GUI
+Wesley is responsible for bridging the gap between the engine and the GUI
