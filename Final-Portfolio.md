@@ -79,9 +79,69 @@
 
 **=> The naiveté of Babington and Mary in their communications made them vulnerable to social engineering. Walsingham knew Queen of Scots would not rest until she regained some, if not all, of her power. Therefore, he used the human resources at his disposal to unfold the assassination plot. The Principal Secretary used Gifford because he knew Mary would trust a fellow Catholic. In other words, Gifford was used to gain Mary’s trust and make her sign her death warrant. In my opinion, Gifford played the more important role because, without his Catholic background, cunning courier skills, and double agency, Mary would not have begun the communication with Babington that led to her death.**
 
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
+
 ### Le Chiffre Indéchiffrable
+
+**1. Important information**
+Fact: The effort required to implement the Vigenere cipher discouraged many people from employing it whereas monoalphabetic was quick and easy to use and impregnable by people not schooled in cryptanalysis
+
+**Fact:** The main two advantages of the Vigenere cipher is that it’s impregnable to frequency analysis and it has a great number of keys. Yet, it was neglected for almost two centuries. The sheer volume of letters to be processed made the Vigenere cipher almost useless.
+
+**Fact:** The homophonic cipher is a type of monoalphabetic cipher because each symbol can only a substitute for one letter. 
+
+**Fact:** Bazeries was the cryptanalyst that broke the Great Cipher and revealed, after two centuries of mystery, the secrets of King Louis XVI.
+
+**Fact:** Although they sound fictional, the evidence in support of the authenticity of the Beale papers is compelling. 
+
+**Reflection:** I think the advantages of the Vigenere cipher and the trade-offs developed is the overlying theme of the chapter because all the alternatives mentioned later in the chapter attempt to reduce complexity in exchange for less security.  
+
+**2. Questioning**
+
+**Answered question:** How does the numbering of different letters relate to its sound? We can think of all the substitutes for the letter as representing the sound of the letter in the ciphertext. 
+
+**Unanswered question:** How was the postal office not able to realize that the Black Chambers were somewhat compromising their business? 
+
+**Unanswered question:** What does Babbage mean by “I wish to God these calculations had been executed by steam!”? 
+ 
+**3. Connection** 
+
+- Based on our discussion of the introduction and reading this chapter, it seems the public need for privacy dates to the days of Morse code when people were asking for a good cipher to ensure privacy in their communications handled by Morse operators.  
+- The author mentioned in the introduction that the NSA might already know secrets on how to break all current ciphers. It is likely the practice was common in the times of Babbage as well, because the author suggests Babbage did not publish his technique to help Britain gain an advantage in wars for decades.  
+
+=> The above connections clarified the text because they relate the chapter to previous readings and one of our objectives for the class: discussing the ever-increasing role of cryptography and privacy in our daily lives.
+
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
+
 ### The Mechanization of Secrecy
 
+**1. Important information**
+
+**Fact:** Guglielmo Marconi, an Italian physicist,  invented radio and sent the first transatlantic radio transmission in December of 1901.
+
+**Fact:** The ADFGVX cipher was developed by the Germans and cracked by the French because the sheer volume of radio traffic required strong cryptanalysis to stay ahead of the enemy during the Great War. 
+
+**Fact:**  The one time pad cipher was invented in response to the insecurity of the modified Vigenere cipher that uses a key that is as long as a message itself. 
+
+**Fact:** The cipher disk is a mechanized version of the Vigenere cipher.
+
+**Reflection:** The Great War was a challenging time for code makers because any new ciphers were eventually broken. The advent of radio made matters worse because radio communications could be intercepted by enemies easily. I think the eventual success of the Enigma machine was spurred on by the Allies arrogance and underestimation of Germany because the Allies’ cryptanalysis bureaus had broken the Zimmerman note and changed the course of history. The interception and cracking of the Zimmerman telegram is a prime example of social engineering to make Mexico look like the incapable party when Germany could not deduce that  their ciphers had been broken by the Allies.
+
+**2. Questioning**
+
+**Answered question:** Why was the one time pad not adopted widely? There would have to be plenty of random keys generated for each message and the army alone sent hundreds, if not thousands, of messages each day. 
+
+**Unanswered question:**  What cipher was used to encrypt the Zimmerman note? 
+
+**Unanswered question:** What did the Kaiser title mean in Germany during the Great War?
+
+**3. Connection**
+- In high school history classes, we were told of the impact of the Zimmerman note on the Great War. However, there was no mention of cryptography and cipher bureaus playing critical roles as well. The book finally answers my question of “couldn’t Germany have encrypted the telegram before sending it?”
+- The technique used by the French to learn a Morse operator’s “fist” sounds like the modern equivalent of using data mining to learn a competitor’s secrets or user’s behavior patterns. Nowadays, this is critical info that drives business decisions. 
+
+=> The connections made are helpful in putting a cryptographic view point on the Zimmerman note based on what I already knew from history classes. 
+
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
 ## Writing Assignments
 ### Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer
