@@ -1,7 +1,7 @@
 # Contents
 [Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#Self-Assessment)
 
-[Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#Reading-Assignments)
+[Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza-Final-Portfolio#Reading-Assignments)
 
 [Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#Writing-Assignments)
 
