@@ -173,7 +173,7 @@ While working on the Analytical engine, Ada developed instructions for doing com
 
 ### Unbreakable Typex
 
-Summary  
+#### Summary  
 The Code Book mentions briefly that Great Britain used an apparently unbreakable cipher, Typex, during World War II. However, no further details are provided explaining why it could not broken. In my exploration on the topic I found two interesting articles on the topic. 
 
   - The Codes and Ciphers article mentions that Typex was based off of the Enigma machines, with major improvements. 
@@ -181,7 +181,7 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 
 => With more drive, I believe the Germans could have used, through espionage, some of the theoretical mathematics developed by Marian Rejewski to analyze and break Typex. Alas, the advancements made by the Poles were to be kept secret. 
 
-Sources
+#### Sources
 
 1. https://www.codesandciphers.org.uk/heritage/ModSec.htm
 2. https://www.theguardian.com/lifeandstyle/2012/jul/18/british-enigma-machine-typex
