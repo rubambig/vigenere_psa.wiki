@@ -1,17 +1,17 @@
 # Contents
-[Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#self-assessment)
+- [Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#self-assessment)
 
-[Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza-Final-Portfolio#reading-assignments)
+- [Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza-Final-Portfolio#reading-assignments)
 
-[Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)
+- [Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)
 
-[In-Class Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#in-class-assessments)
+- [In-Class Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
 
-[Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
+- [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
-# Self Assessment
+## Self Assessment
 
-# Reading Assignments
+## Reading Assignments
 ## Introduction
 
 1. What are Singh's goals in writing this book?
@@ -38,13 +38,13 @@
 ## The Mechanization of Secrecy
 
 
-# Writing Assignments
+## Writing Assignments
 ## Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer
 ## Facebook/Twitter Prediction Response
 ## Unbreakable Typex
 ## Proximity Based Beacon Technology
 
-# In-Class Assessements
+## Assessments
 ## In-Class Assessment 1
 ### Assessment 1 - Initial Work
 ### Assessment 1 - Reflection
@@ -65,7 +65,7 @@
 ### Assessment 4 - Reflection
 ### Assessment 4 - Revision
 
-# Semester Group Project
+## Semester Group Project
 ## [Project Proposal](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/MTH-312-Semester-Project-Proposal.pdf)
 ## Project Source Code
 ## Project Final Report
