@@ -191,9 +191,9 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 
 ## Assessments
 ### In-Class Assessment 1
-#### [Assessment 1 - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment-1_Initial-Work.pdf)
-#### [Assessment 1 - Reflection](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment-1_Reflection.pdf)
-#### [Assessment 1 - Revision](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment-1_Revisions.pdf)
+#### [Assessment 1 - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial-Work.pdf)
+#### [Assessment 1 - Reflection](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection.pdf)
+#### [Assessment 1 - Revision](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Revisions.pdf)
 
 ### In-Class Assessment 2
 #### Assessment 2 - Initial Work
