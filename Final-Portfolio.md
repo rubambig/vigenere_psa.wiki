@@ -1,13 +1,13 @@
 # Contents
-[Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#Self-Assessment)
+[Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#self-assessment)
 
-[Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza-Final-Portfolio#Reading-Assignments)
+[Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza-Final-Portfolio#reading-assignments)
 
-[Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#Writing-Assignments)
+[Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)
 
-[In-Class Assessments](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#In-Class-Assessments)
+[In-Class Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#in-class-assessments)
 
-[Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Gloire-Rubambiza---Final-Portfolio#Semester-Group-Project)
+[Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
 # Self Assessment
 
@@ -29,6 +29,8 @@
 4. What is the difference between a code and a cipher?
 
 **=> A code is a replacement of a word or phrase by another word, symbol or number whereas a cipher replaces letters in a word by other letters.**
+
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
 ## The Cipher of Mary Queen of Scots
 
