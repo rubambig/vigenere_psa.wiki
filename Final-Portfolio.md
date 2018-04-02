@@ -14,69 +14,54 @@
 ## Reading Assignments
 ### Introduction
 
-1. What are Singh's goals in writing this book?
-
+1. What are Singh's goals in writing this book?  
 **=> Singh’s goals in writing the book are to give a timeline to the evolution of codes and to prove the relevance of cryptography today.** 
 
-2. Why is (strong) encryption important today?
-
+2. Why is (strong) encryption important today?  
 **=> Strong encryption is important now more than ever because of our overwhelming reliance on interceptable forms of communication such as emails and the Internet economy.**
 
-3. On page xv, Singh states that "... the public's growing demand for cryptography conflicts with the needs of law enforcement and national security." Do you think this is true? In what ways does it conflict? In particular, does strong encryption make law enforcement harder than it was before electronic communication (and thus wire taps) were possible?
-
+3. On page xv, Singh states that "... the public's growing demand for cryptography conflicts with the needs of law enforcement and national security." Do you think this is true? In what ways does it conflict? In particular, does strong encryption make law enforcement harder than it was before electronic communication (and thus wire taps) were possible?  
 **=> To a certain extent, it is true. Case in point, the U.S government asking Apple for a backdoor into their software to unlock a dead terrorist’s phone. The conflict mostly stems from people distrusting law enforcement i.e. suspicion that officers have backdoors into their private data. In my humble opinion, strong encryption does not make law enforcement harder. On the contrary, it makes it easier for law enforcement officers to have centralized and encrypted systems/databases to help them do their jobs more efficiently. Additionally, government agencies pour a lot of money into encryption research to (secretly) undermine the public’s demand for privacy.**
 
-4. What is the difference between a code and a cipher?
-
+4. What is the difference between a code and a cipher?  
 **=> A code is a replacement of a word or phrase by another word, symbol or number whereas a cipher replaces letters in a word by other letters.**
 
 [Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
 ### The Cipher of Mary Queen of Scots
 
-1. What were some reasons Queen Elizabeth might not have wanted to execute Mary?
-
+1. What were some reasons Queen Elizabeth might not have wanted to execute Mary?  
 **=> Queen Elizabeth might not have wanted to execute Mary because she was her cousin. More importantly, Mary was the Queen of Scots, for killing Mary would set an undesirable precedent she was the head of another state.**
 
-2. What is steganography and how does it differ from cryptography?
-
+2. What is steganography and how does it differ from cryptography?  
 **=> Steganography involves discreet communication through hiding the existence of a message. It differs from cryptography because the latter hides the meaning of a message. Cryptography is, for the most part, immune to message interception whereas steganography is not.**
 
-3. What is the difference between a transposition cipher and a substitution cipher?
-
+3. What is the difference between a transposition cipher and a substitution cipher?  
 **=> The difference between a transposition and substitution cipher is that the former keeps the identity of the letters and shuffles their positions in a message whereas the latter obscures the identity of the letters while keeping their positions intact in a message.**
 
-4. What is a scytale and how is it used?
-
+4. What is a scytale and how is it used?  
 **=> A scytale is a wooden staff that was utilized by Spartans as the first military cryptographic device. By laying strips of leather on the scytale and writing a message on it, a sender can cipher a message that only a receiver with a scytale of a similar diameter may be able to decipher. Individually, the strips of letter contain meaningless letters.** 
 
-5. Singh discusses the Kama-Sutra and mlecchita-vikalpā. Why might this "art" have been more important for women than for men?
-
+5. Singh discusses the Kama-Sutra and mlecchita-vikalpā. Why might this "art" have been more important for women than for men?  
 **=> It might have been more important because there might have been repercussions for women with secret liaisons in case their patriarchal figure, be they husband or father, found out about said liaisons.** 
  
 
-6. What is the Caesar cipher?
-
+6. What is the Caesar cipher?  
 **=> The Caesar cipher substitutes letters from plain text with letters from a cipher alphabet that have been shifted one or more positions down the regular alphabet i.e. A for D, B for and E and so on.** 
 
-7. Discuss the role of a secret key in cryptography.
-
+7. Discuss the role of a secret key in cryptography.  
 **=> The role of a secret key in cryptography is to establish a specific way to use a general encryption algorithm. For instance, in the case of a substitution cipher, the secret key would determine the cipher alphabet to be used.** 
 
-8. Compare and contrast the atbash cipher and the Caesar cipher.
-
+8. Compare and contrast the atbash cipher and the Caesar cipher.  
 **=> Both ciphers are ancient and based on substitution of letters. The atbash cipher replaces a letter based on its relative position to the end of the alphabet whereas the Caesar cipher replaces a letter based on a secret key that defines the cipher alphabet.**
 
-9. What are nulls?
-
+9. What are nulls?  
 **=> Nulls are symbols or letters in a deciphered message that are not substitutes for any letters, but rather meaningless noise to throw off anyone trying to decipher the message that is not the intended recipient.**
  
-10. Discuss the relative merits of ciphers, codes (and codebooks), and nomenclators.
-
+10. Discuss the relative merits of ciphers, codes (and codebooks), and nomenclators.  
 **=> Nomenclators build off the separate complexities of ciphers and codewords by combining them into a single codebook whose encryption relies on ciphering the majority of the message and sprinkling codewords. Codes and ciphers are secure on their own merits. However, the summation of the two into nomenclators is no more secure than codes and ciphers individually. In other words, nomenclators are vulnerable to frequency analysis and context analysis, so to speak, just as ciphers and codewords are, respectively.**
 
-11. Discuss the role of "social engineering" in the unmasking of the Babington plot. In particular, do you think Gifford or Phelippes played the more important role?
-
+11. Discuss the role of "social engineering" in the unmasking of the Babington plot. In particular, do you think Gifford or Phelippes played the more important role?  
 **=> The naiveté of Babington and Mary in their communications made them vulnerable to social engineering. Walsingham knew Queen of Scots would not rest until she regained some, if not all, of her power. Therefore, he used the human resources at his disposal to unfold the assassination plot. The Principal Secretary used Gifford because he knew Mary would trust a fellow Catholic. In other words, Gifford was used to gain Mary’s trust and make her sign her death warrant. In my opinion, Gifford played the more important role because, without his Catholic background, cunning courier skills, and double agency, Mary would not have begun the communication with Babington that led to her death.**
 
 [Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
@@ -147,24 +132,25 @@ Fact: The effort required to implement the Vigenere cipher discouraged many peop
 ### Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer
 
 #### 1.	Childhood and Education
-##### 1.1. Family lineage and education
+
+##### 1.1. Family lineage and education  
 Ada Byron Lovelace, born Augusta Ada Byron in 1815, was the only child of George Gordon Byron, a celebrated British poet and Anne Isabella (“Annabella”) Milbanke [1].  Born in a troubled marriage, Ada barely knew her father. Like Ada, George had a volatile childhood despite being born of parents of high rank in England. George left England shortly after Ada’s birth without any warning to his destination. Therefore, Ada was raised by a single mother. 
 Intermittently, Anabella would suspect George of a mental illness despite his penmanship genius. As such, Ada once wrote to her mother that she would like to redeem her father’s “misused genius” by bringing out great truths and principles [2]. Such a statement from a girl was rare in Victorian England because the education of girls with Ada’s rank included the social graces, music, painting and foreign languages. However, through a passion passed on from her mother, Ada pursued her interest in Mathematics and Italian. Through her contributions to the Difference and Analytical Engines developed by Charles Babbage, she has been dubbed as the first computer programmer. 
-##### 1.2.	Psychological analysis 
+
+##### 1.2. Psychological analysis   
 Psychological theory provides an explanation for children raised in families with constant stress yet lead successful lives as adults – an external and influential mentor. Interestingly, it is unclear whether such a mentor for Ada was embodied in Charles Babbage or a motivational adoration of her deceased father. Although she met Babbage aged seventeen, Ada is also quoted writing to her mother, regarding her father, that: “If he has transmitted to me any portion of that genius, I would use it to bring out great truths and principles. I think he has bequeathed this task to me. I have this feeling strongly; and there is a pleasure attending it” [2].
 
 #### 2.	Charles Babbage and the Difference Engines.
 
-##### 2.1. Life as Lady Lovelace
+##### 2.1. Life as Lady Lovelace  
 Ada began collaborating with Charles Babbage on a translation project when she was in her mid-twenties and married to William King, Lord Lovelace [1]. It is surprising that, in Victorian England, William was not intimated by an intellectually superior wife and had no issue with Ada working with Charles Babbage. In fact, the Babbages and Lovelaces eventually became close family friends. 
-##### 2.2. Generalized Contributions
 
+##### 2.2. Generalized Contributions  
 The pioneering collaboration between Ada and Charles began as a translation of a paper describing the function and theory of Charles’ Analytical engine written by L. F. Menebrea, an Italian Mathematician and ambassador to France. Ada translated the paper from French to English.
 Through her translation work on the Menebrea paper, Ada annotated the original paper so much that the annotations superseded the original paper. Charles suggested that Ada publishes her annotations as an original paper, but Ada preferred to honor her commitment to the publisher, which was to translate Menebrea’s text [1]. Ultimately, Ada chose to sign her completed work under the alias of “A.A.L.” – an acronym only a few close friends and family members knew was Lady Lovelace. 
 
-##### 2.3. Computing Contributions
-
- In annotating the Menebrea text, Ada observed that human-facilitated calculations are error prone because of the shifting meaning of many of the symbols used in mathematical notation and operations [3]. Ada stresses the importance of separating the annotation of numerical operations from numerical data and operations. Furthermore, Ada distinguished the Analytical Engine from the Difference Engine as the former embodying the science of operations while the latter embodies one particular and very limited set of operations [3].  Given succinct abstraction of numerical data and operations, then it is possible to represent entities – which are synonymous to the Object-Oriented paradigm in computer programming [4].
+##### 2.3. Computing Contributions  
+In annotating the Menebrea text, Ada observed that human-facilitated calculations are error prone because of the shifting meaning of many of the symbols used in mathematical notation and operations [3]. Ada stresses the importance of separating the annotation of numerical operations from numerical data and operations. Furthermore, Ada distinguished the Analytical Engine from the Difference Engine as the former embodying the science of operations while the latter embodies one particular and very limited set of operations [3].  Given succinct abstraction of numerical data and operations, then it is possible to represent entities – which are synonymous to the Object-Oriented paradigm in computer programming [4].
 In addition to data abstraction, Lady Lovelace predicted one of the most important shortcomings of computer programming – at least before the advent of artificial intelligence; that is the need for human instruction and intervention in any successful computations. 
 She warns that “the Analytical engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform. It can follow analysis, but it has no power anticipating any analytical revelations or truths. Its province is to assist us in making available what we are already acquainted with. Any thinking which the machines do indeed do must be put in. They must be programmed to think and cannot do so for themselves” [1].
 
@@ -184,7 +170,23 @@ While working on the Analytical engine, Ada developed instructions for doing com
 [4] 	D. Swade, The Babbage Engine, Mountain View: Computer History Museum, 2018. 
 
 ### Facebook/Twitter Prediction Response
+
 ### Unbreakable Typex
+
+Summary  
+The Code Book mentions briefly that Great Britain used an apparently unbreakable cipher, Typex, during World War II. However, no further details are provided explaining why it could not broken. In my exploration on the topic I found two interesting articles on the topic. 
+
+  - The Codes and Ciphers article mentions that Typex was based off of the Enigma machines, with major improvements. 
+  - The Guardian notes in its article that Germans declared Typex “unbreakable” after only 6 weeks of attempting to break the cipher system. Additionally, the article notes that the development of Typex infringed several German patents. 
+
+=> With more drive, I believe the Germans could have used, through espionage, some of the theoretical mathematics developed by Marian Rejewski to analyze and break Typex. Alas, the advancements made by the Poles were to be kept secret. 
+
+Sources
+
+1. https://www.codesandciphers.org.uk/heritage/ModSec.htm
+2. https://www.theguardian.com/lifeandstyle/2012/jul/18/british-enigma-machine-typex
+
+
 ### Proximity Based Beacon Technology
 
 ## Assessments
