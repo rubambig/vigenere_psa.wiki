@@ -23,3 +23,5 @@ Gloire is responsible for the GUI
 Colin is responsible for the engine/model
 
 Wesley is responsible for bridging the gap between the engine and the GUI
+
+Tom is responsible for documentation and coordination of final presentation
