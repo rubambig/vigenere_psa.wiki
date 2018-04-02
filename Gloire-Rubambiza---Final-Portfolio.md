@@ -1,13 +1,20 @@
-## Gloire Rubambiza - MTH 312 - Cryptography and Privacy - Final Portfolio
+# Contents
+[Self Assessment]()
 
-# Table of Contents
+[Reading Assignments]()
+
+[Writing Assignments]()
+
+[In-Class Assessments]()
+
+[Semester Group Project]()
 
 # Self Assessment
 
 # Reading Assignments
 ## Introduction
 ## The Cipher of Mary Queen of Scots
-## Le Chiffre Indechiffrable
+## Le Chiffre Indéchiffrable
 ## The Mechanization of Secrecy
 
 
