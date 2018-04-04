@@ -167,9 +167,19 @@ While working on the Analytical engine, Ada developed instructions for doing com
 
 [3] 	M. Philip and M. Emily, "Sketch of the Analytical Engine Invented by Charles Babbage by L. F. Menebrea. With Notes upon the Memoir by the Tranlsator, Ada Augusta, Countess of Lovelace," in Charles Babbage and His Calculating Engines, New York, Dover Publications, Inc., 1961, pp. 225-297.
 
-[4] 	D. Swade, The Babbage Engine, Mountain View: Computer History Museum, 2018. 
+[4] 	D. Swade, The Babbage Engine, Mountain View: Computer History Museum, 2018.
 
-### Facebook/Twitter Prediction Response
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
+
+### Facebook Prediction Essay  
+Taking the personality test offered by the University of Cambridge was interesting, funny, scary and uplifting at the same time.  Overall, it reiterates previous personality tests taken in my previous Psychology classes and online personality tests. However, the other tests required my explicit participation to provide the information.  
+As a budding computer scientist, I found the personality test interesting. The results made me wonder on the techniques used to compile the 53,000 words that provide the base for the personality tests. In other words, the data mining techniques used to find themes for the Big 5 personalities.  
+As a social media user, the results offered comic relief; that is I could never predict in a million years that liking Eminem and SpongeBob Squarepants makes me appear more feminine. Ironically, liking Kevin Hart (a comedian) on Facebook in search for comic relief indicates that I am less satisfied with life.  
+As a student with interests in security and privacy, I was horrified by the level of accuracy on the personality type. Despite consenting to their access of Facebook posts, I strongly believe that any interested party with enough resources would be able to predict my personality with the bare minimum public information on my Facebook profile.  
+As an aspiring professional, it was uplifting because, according to the test, my digital footprint based on Facebook posts resembles that of a 27-year-old whereas I am only 23 years old. This indicates I am more carefully than I originally predicted about my digital footprint in anticipation of potential employers checking my social media profiles.  
+Ultimately, my evaluation of the test is as follows: the prediction of my leadership potential, political and religious leanings based on likes worries me the most as a professional. A question that was raised while looking at the results was the number of individuals, other than potential employers, that would actually care enough to stalk me and find the information. 
+
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
 ### Unbreakable Typex
 
