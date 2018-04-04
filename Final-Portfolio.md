@@ -12,10 +12,10 @@
    - [Proximity Based Beacon Technology Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#proximity-based-beacon-technology-essay)
    - [Unbreakable Typex?](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#unbreakable-typex?)
 4. [Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
-   - [Assessment 1](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#Assessment-1)
-   - [Assessment 2](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#Assessment-2)
-   - [Assessment 3](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#Assessment-3)
-   - [Assessment 4](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#Assessment-4)
+   - [Assessment 1](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-1)
+   - [Assessment 2](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-2)
+   - [Assessment 3](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-3)
+   - [Assessment 4](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-4)
 5. [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
 ## Self Assessment
