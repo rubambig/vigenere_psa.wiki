@@ -175,10 +175,10 @@ While working on the Analytical engine, Ada developed instructions for doing com
 ### Facebook Prediction Essay  
 Taking the personality test offered by the University of Cambridge was interesting, funny, scary and uplifting at the same time.  Overall, it reiterates results from previous personality tests taken in my past Psychology classes and online personality tests. However, the other tests required explicit participation to provide the information.  
 As a budding computer scientist, I found the personality test interesting. The results made me wonder on the techniques used to compile the 53,000 words that provide the base for the personality tests. In other words, the data mining techniques used to find themes for the Big 5 personalities.  
-As a social media user, the results offered comic relief; that is I could never predict in a million years that liking Eminem and SpongeBob Squarepants makes me appear more feminine. Ironically, liking Kevin Hart (a comedian) on Facebook in search for comic relief indicates that I am less satisfied with life.  
+As a social media user, the results offered comic relief; that is, I could never predict in a million years that liking Eminem and SpongeBob SquarePants makes me appear more feminine. Ironically, liking Kevin Hart (a comedian) on Facebook in search for comic relief indicates that I am less satisfied with life.  
 As a student with interests in security and privacy, I was horrified by the level of accuracy on the personality type. Despite consenting to their access of Facebook posts, I strongly believe that any interested party with enough resources would be able to predict my personality with the bare minimum public information on my Facebook profile.  
 As an aspiring professional, it was uplifting because, according to the test, my digital footprint based on Facebook posts resembles that of a 27-year-old whereas I am only 23 years old. This indicates I am more carefully than I originally predicted about my digital footprint in anticipation of potential employers checking my social media profiles.  
-Ultimately, my evaluation of the test is as follows: the prediction of my leadership potential, political and religious leanings based on likes worries me the most as a professional. A question that was raised while looking at the results was the number of individuals, other than potential employers, that would actually care enough to stalk me and find the information. 
+Ultimately, my evaluation of the test is as follows: the prediction of my leadership potential, political and religious leanings based on likes worries me the most as a professional. A question that was raised while looking at the results was the number of individuals, other than potential employers, that would care enough to stalk me and find the information. 
 
 [Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
@@ -199,6 +199,13 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 
 
 ### Proximity Based Beacon Technology
+The TechTarget articles touches important facets of privacy concerns that are bound to rise with proximity beacon technology. It is understandable that the retail industry has been struggling with in-store sales lately, but their solution (BLE transmitters) to entice customers is questionable.  
+Personally, I am not interested in Rosetta Stone, but the issue hits closer to home when I consider a local retail giant - Meijer.  
+Now that I understand beacon technology, I have realized that the Meijer store in Standle enticed me into it using it without fully understanding. In other words, the push notifications I receive every time I am near Standale look innocent. However, I am longer comfortable with my decision after reading the article.  
+Granted, I enjoy discounts from retailers. But, I value my personal data more. The fact that the Meijer store can collect my location information each time I approach their store worries me because this sets a precedent that enables Meijer to influence my behavior even further. The furthest I am willing to tolerate privacy intrusion in exchange for discounts is handing out my phone number.  
+As a millennial in this rapidly evolving digital age, I am fully aware that my data is a commodity. I am comfortable sharing basic profile information, namely email, name and age. However, I am not on board with any companies that share my information without explicit approval. In other words, I would appreciate an opt-in opportunity from a retailer if my details are about to be shared with a third party. The opt-in versus opt-out opportunity was extensively debated in my database course at GVSU, and the general verdict was to give customers the opportunity to opt-in. The advent of beacon technology brings new questions and concerns. With constant customer movement, how secure will the data transfer and storage be when there is too much information being collected? Can the government subpoena such information in criminal investigations? Only time will tell. 
+
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
 ## Assessments
 ### In-Class Assessment 1
