@@ -1,13 +1,16 @@
 # Contents
-- [Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#self-assessment)
+1. [Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#self-assessment)
 
-- [Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#reading-assignments)
+2. [Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#reading-assignments)
+   - [Introduction](introduction)
+   - [The Cipher of Mary Queen of Scots](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#the-cipher-of-mary-queen-of-scots)
+   - [Le Chiffre Indéchiffrable](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#le-chiffre-indéchiffrable)
+   - [The Mechanization of Secrecy](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#the-mechanization-of-secrecy)
+3. [Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)
 
-- [Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)
+4. [Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
 
-- [Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
-
-- [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
+5. [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
 ## Self Assessment
 
