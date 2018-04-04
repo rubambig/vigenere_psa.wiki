@@ -2,14 +2,20 @@
 1. [Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#self-assessment)
 
 2. [Reading Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#reading-assignments)
-   - [Introduction](introduction)
+   - [Introduction](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#introduction)
    - [The Cipher of Mary Queen of Scots](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#the-cipher-of-mary-queen-of-scots)
    - [Le Chiffre Indéchiffrable](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#le-chiffre-indéchiffrable)
    - [The Mechanization of Secrecy](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#the-mechanization-of-secrecy)
-3. [Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)
-
+3. [Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)  
+   - [Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-:-an-analysis-of-the-life-of-the-earliest-computer-programmer)
+   - [Facebook Prediction Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#facebook-prediction-essay )
+   - [Proximity Based Beacon Technology Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#proximity-based-beacon-technology-essay)
+   - [Unbreakable Typex?](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#unbreakable-typex?)
 4. [Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
-
+   - [Assessment 1](#Assessment-1)
+   - [Assessment 2](#Assessment-2)
+   - [Assessment 3](#Assessment-3)
+   - [Assessment 4](#Assessment-4)
 5. [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
 ## Self Assessment
@@ -185,7 +191,17 @@ Ultimately, my evaluation of the test is as follows: the prediction of my leader
 
 [Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
-### Unbreakable Typex
+
+### Proximity Based Beacon Technology Essay
+The TechTarget articles touches important facets of privacy concerns that are bound to rise with proximity beacon technology. It is understandable that the retail industry has been struggling with in-store sales lately, but their solution (BLE transmitters) to entice customers is questionable.  
+Personally, I am not interested in Rosetta Stone, but the issue hits closer to home when I consider a local retail giant - Meijer.  
+Now that I understand beacon technology, I have realized that the Meijer store in Standle enticed me into it using it without fully understanding. In other words, the push notifications I receive every time I am near Standale look innocent. However, I am longer comfortable with my decision after reading the article.  
+Granted, I enjoy discounts from retailers. But, I value my personal data more. The fact that the Meijer store can collect my location information each time I approach their store worries me because this sets a precedent that enables Meijer to influence my behavior even further. The furthest I am willing to tolerate privacy intrusion in exchange for discounts is handing out my phone number.  
+As a millennial in this rapidly evolving digital age, I am fully aware that my data is a commodity. I am comfortable sharing basic profile information, namely email, name and age. However, I am not on board with any companies that share my information without explicit approval. In other words, I would appreciate an opt-in opportunity from a retailer if my details are about to be shared with a third party. The opt-in versus opt-out opportunity was extensively debated in my database course at GVSU, and the general verdict was to give customers the opportunity to opt-in. The advent of beacon technology brings new questions and concerns. With constant customer movement, how secure will the data transfer and storage be when there is too much information being collected? Can the government subpoena such information in criminal investigations? Only time will tell. 
+
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
+
+### Unbreakable Typex?
 
 #### Summary  
 The Code Book mentions briefly that Great Britain used an apparently unbreakable cipher, Typex, during World War II. However, no further details are provided explaining why it could not broken. In my exploration on the topic I found two interesting articles on the topic. 
@@ -200,33 +216,25 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 1. https://www.codesandciphers.org.uk/heritage/ModSec.htm
 2. https://www.theguardian.com/lifeandstyle/2012/jul/18/british-enigma-machine-typex
 
-
-### Proximity Based Beacon Technology
-The TechTarget articles touches important facets of privacy concerns that are bound to rise with proximity beacon technology. It is understandable that the retail industry has been struggling with in-store sales lately, but their solution (BLE transmitters) to entice customers is questionable.  
-Personally, I am not interested in Rosetta Stone, but the issue hits closer to home when I consider a local retail giant - Meijer.  
-Now that I understand beacon technology, I have realized that the Meijer store in Standle enticed me into it using it without fully understanding. In other words, the push notifications I receive every time I am near Standale look innocent. However, I am longer comfortable with my decision after reading the article.  
-Granted, I enjoy discounts from retailers. But, I value my personal data more. The fact that the Meijer store can collect my location information each time I approach their store worries me because this sets a precedent that enables Meijer to influence my behavior even further. The furthest I am willing to tolerate privacy intrusion in exchange for discounts is handing out my phone number.  
-As a millennial in this rapidly evolving digital age, I am fully aware that my data is a commodity. I am comfortable sharing basic profile information, namely email, name and age. However, I am not on board with any companies that share my information without explicit approval. In other words, I would appreciate an opt-in opportunity from a retailer if my details are about to be shared with a third party. The opt-in versus opt-out opportunity was extensively debated in my database course at GVSU, and the general verdict was to give customers the opportunity to opt-in. The advent of beacon technology brings new questions and concerns. With constant customer movement, how secure will the data transfer and storage be when there is too much information being collected? Can the government subpoena such information in criminal investigations? Only time will tell. 
-
 [Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
 ## Assessments
-### In-Class Assessment 1
+### Assessment 1
 #### [Assessment 1 - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial_Work.pdf)
 #### [Assessment 1 - Reflection](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection.pdf)
 #### [Assessment 1 - Revision](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Revisions.pdf)
 
-### In-Class Assessment 2
+### Assessment 2
 #### Assessment 2 - Initial Work
 #### Assessment 2 - Reflection
 #### Assessment 2 - Revision
 
-### In-Class Assessment 3
+### Assessment 3
 #### Assessment 3 - Initial Work
 #### Assessment 3 - Reflection
 
 
-### In-Class Assessment 4
+### Assessment 4
 #### Assessment 4 - Initial Work
 #### Assessment 4 - Reflection
 #### Assessment 4 - Revision
