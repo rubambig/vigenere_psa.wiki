@@ -222,13 +222,11 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 ## Assessments
 ### Assessment 1
 #### [Assessment 1 - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial_Work.pdf)
-#### [Assessment 1 - Reflection](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection.pdf)
-#### [Assessment 1 - Revision](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Revisions.pdf)
+#### [Assessment 1 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection_Revision.pdf)
 
 ### Assessment 2
-#### Assessment 2 - Initial Work
-#### Assessment 2 - Reflection
-#### Assessment 2 - Revision
+#### [Assessment 2 - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf)
+#### [Assessment 2 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Reflection_Revision.pdf)
 
 ### Assessment 3
 #### Assessment 3 - Initial Work
