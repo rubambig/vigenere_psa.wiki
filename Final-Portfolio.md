@@ -7,7 +7,7 @@
    - [Le Chiffre Indéchiffrable](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#le-chiffre-indéchiffrable)
    - [The Mechanization of Secrecy](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#the-mechanization-of-secrecy)
 3. [Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)  
-   - [Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-:-an-analysis-of-the-life-of-the-earliest-computer-programmer)
+   - [Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-\:-an-analysis-of-the-life-of-the-earliest-computer-programmer)
    - [Facebook Prediction Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#facebook-prediction-essay)
    - [Proximity Based Beacon Technology Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#proximity-based-beacon-technology-essay)
    - [Unbreakable Typex?](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#unbreakable-typex?)
