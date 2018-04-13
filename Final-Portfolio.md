@@ -274,8 +274,8 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 #### Assessment 4 - Revision
 
 ## Semester Group Project
-## [Project Proposal](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/MTH-312-Semester-Project-Proposal.pdf)
-## Project Source Code
-## Project Final Report
+### [Project Proposal](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/MTH-312-Semester-Project-Proposal.pdf)
+### Project Source Code
+### Project Final Report
 
 
