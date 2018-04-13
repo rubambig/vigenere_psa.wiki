@@ -15,6 +15,7 @@
    - [Assessment 1](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-1)
    - [Assessment 2](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-2)
    - [Assessment 3](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-3)
+   - [Assessment 4 Prep](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-4-prep)
    - [Assessment 4](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-4)
 5. [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
@@ -233,6 +234,8 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 #### Assessment 3 - Initial Work
 #### Assessment 3 - Reflection
 
+### Assessment 4 Prep
+#### [Assessment 4 Prep - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_4_Prep.pdf)
 
 ### Assessment 4
 #### Assessment 4 - Initial Work
