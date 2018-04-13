@@ -8,7 +8,7 @@
    - [The Mechanization of Secrecy](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#the-mechanization-of-secrecy)
 3. [Writing Assignments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#writing-assignments)  
    - [Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-:-an-analysis-of-the-life-of-the-earliest-computer-programmer)
-   - [Facebook Prediction Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#facebook-prediction-essay )
+   - [Facebook Prediction Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#facebook-prediction-essay)
    - [Proximity Based Beacon Technology Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#proximity-based-beacon-technology-essay)
    - [Unbreakable Typex?](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#unbreakable-typex?)
 4. [Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
@@ -20,6 +20,40 @@
 5. [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
 ## Self Assessment
+- Based on my assessment of my provisional portfolio, I demonstrate proficiency in class outcomes at the
+A- level.
+- In addition to [connecting](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#facebook-prediction-essay) the course to the [outside world](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#proximity-based-beacon-technology-essay), I have shown the ability to develop and solve
+challenging problems independently. The evidence is as follows:
+   - In [Ada Lovelace: An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-:-an-analysis-of-the-life-of-the-earliest-computer-programmer), I connect Ada
+Lovelace’s childhood to my knowledge from my issues course on Health Psychology.
+   - In [question 6](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial_Work.pdf) of the first in-class assessment, I develop the problem by showing the scaffolding for
+converting a number from base 16 to binary.
+   - In [question 9](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial_Work.pdf) of the first assessment and [questions 4 and 7](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) of the second assessment, I solve error prone
+problems such as the Vigenere cipher, repeated squaring and Affine Shift translation, and the
+Router cipher with minimal support.
+   - In all [reading summaries](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#reading-assignments), I show adequate connections between our class and the real world. For
+instance, the [continued secrecy of cryptographic advancements](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#le-chiffre-indéchiffrable) by governments in the 19th century
+(Babbage in England) and 21st century (NSA in the USA).
+- I demonstrate advanced reasoning, a high level of intellectual curiosity, and mathematical thinking -
+with evidence as follows:
+   - In [question 7](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) of the second assessment, in an attempt to save computation time, I check whether the
+greatest common factor of 67 and 7 is 1 before proceeding to the algebraic operations to find the
+multiplicative inverse.
+   - In [question 4](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) and the [reflection](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Reflection_Revision.pdf) for the second assessment, I find the relevant characteristics of
+repeated squaring by realizing that every exponent can be expressed as an addition of powers of 2
+and mark the relevant powers that are needed for the final answer.
+   - In [Ada Lovelace: An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-:-an-analysis-of-the-life-of-the-earliest-computer-programmer), I demonstrate high
+intellectual curiosity by providing a detailed, yet concise, paper on the life and contributions of Ada
+Lovelace to the computing field.
+- Except for minor organization flaws , I have shown the ability to write clear, correct, and well-organized
+solutions to problems as demonstrated by the [revisions for the first assessment](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection_Revision.pdf), [question 4](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) of the
+second assessment, and [question 5](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_3_Initial_Work_Reflection.pdf) of the third assessment. Additionally, I have demonstrated the
+ability to write clear, well-reasoned papers in [Ada Lovelace: An Analysis of the Life of the Earliest
+Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-:-an-analysis-of-the-life-of-the-earliest-computer-programmer) as well as the [project proposal](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/MTH-312-Semester-Project-Proposal.pdf).
+- Lastly, the [assessment reflections](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection_Revision.pdf)
+ demonstrate errors in initial work as opportunities for improvement.
+The [revisions](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Reflection_Revision.pdf) provide cleaner answers to less than stellar initial work and contain minor oversights, if
+any
 
 ## Reading Assignments
 ### Introduction
