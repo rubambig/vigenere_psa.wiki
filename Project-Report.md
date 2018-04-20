@@ -1,7 +1,7 @@
-# MTH 312 - Pedagogical Vigenere Cipher - Final Report
+# MTH 312 - Pedagogical Vigenère Cipher - Final Report
 ## Team Members: Gloire Rubambiza, Tom Novakoski, Colin Smith, Wesley Guthrie
 ## 1. Introduction
-The Vigenère cipher, developed by Blaise de Vigenère in the 1523, is a polyalphabetic cryptographic system that relies on a secret key shared by a sender a receiver. The secret key determines the cipher alphabets to be used when encrypting and decrypting messages. Despite its promise of security against people not schooled in cryptanalysis, the system was not widely adopted in its infancy in the 16th century mostly due to its complexity. In this project, we are reaching out to the public to provide them with a basic understanding of the Vigenère cipher. 
+The Vigenère cipher, developed by Blaise de Vigenère in the 1523, is a poly-alphabetic cryptographic system that relies on a secret key shared by a sender a receiver. The secret key determines the cipher alphabets to be used when encrypting and decrypting messages. Despite its promise of security against people not schooled in cryptanalysis, the system was not widely adopted in its infancy in the 16th century mostly due to its complexity. In this project, we are reaching out to the public to provide them with a basic understanding of the Vigenère cipher. 
 
 ## 2. Public Service Project
 Because the general public uses applications on their smartphones and desktops on a daily basis, we explored that space to achieve our goal of introducing them to the Vigenère cipher. Specifically, we built a Java program that a user can launch and easily step through to learn about the encryption and decryption process of the Vigenère cipher. 
