@@ -273,7 +273,7 @@ Because most of the exercises were done in my notebook, I have attached them [he
 
 ### Assessment 2
 #### [Assessment 2 - Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf)
-#### [Assessment 2 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/blob/masterblob/master/docs/Assessment_2_Reflection_Revision.pdf)
+#### [Assessment 2 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf)
 
 ### Assessment 3
 #### [Assessment 3 - Initial Work + Reflection](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_3_Initial_Work_Reflection.pdf)
