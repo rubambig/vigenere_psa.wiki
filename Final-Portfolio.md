@@ -26,7 +26,7 @@ A- level.
 challenging problems independently. The evidence is as follows:
    - In [Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer), I connect Ada
 Lovelace’s childhood to my knowledge from my issues course on Health Psychology.
-   - In [question 6](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial_Work.pdf) of the first in-class assessment, I develop the problem by showing the scaffolding for
+   - In [question 6](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf) of the first in-class assessment, I develop the problem by showing the scaffolding for
 converting a number from base 16 to binary.
    - In [question 9](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial_Work.pdf) of the first assessment and [questions 4 and 7](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) of the second assessment, I solve error prone
 problems such as the Vigenere cipher, repeated squaring and Affine Shift translation, and the
