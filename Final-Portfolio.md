@@ -11,17 +11,18 @@
    - [Facebook Prediction Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#facebook-prediction-essay)
    - [Proximity Based Beacon Technology Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#proximity-based-beacon-technology-essay)
    - [Unbreakable Typex?](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#unbreakable-typex)
-4. [Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
+4. [Homework And Exercises](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#exercises)
+5. [Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
    - [Assessment 1](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-1)
    - [Assessment 2](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-2)
    - [Assessment 3](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-3)
    - [Assessment 4 Prep](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-4-prep)
    - [Assessment 4](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-4)
-5. [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
+6. [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
 ## Self Assessment
 - Based on my assessment of my provisional portfolio, I demonstrate proficiency in class outcomes at the
-A- level.
+A level.
 - In addition to [connecting](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#facebook-prediction-essay) the course to the [outside world](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#proximity-based-beacon-technology-essay), I have shown the ability to develop and solve
 challenging problems independently. The evidence is as follows:
    - In [Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer), I connect Ada
@@ -261,6 +262,9 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 2. https://www.theguardian.com/lifeandstyle/2012/jul/18/british-enigma-machine-typex
 
 [Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
+
+## Exercises
+Because most of the exercises were done in my notebook, I have attached them [here](https://github.com/rubambig/vigenere_psa/blob/master/docs/Exercises.pdf) as a PDF built from images.
 
 ## Assessments
 ### Assessment 1
