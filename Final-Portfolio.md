@@ -48,12 +48,16 @@ intellectual curiosity by providing a detailed, yet concise, paper on the life a
 Lovelace to the computing field.
 - I have shown the ability to write clear, correct, and well-organized
 solutions to problems - with evidence as follows:
-   -  [revisions for the first assessment](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
-   - [question 4](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf) of the
+   - [Question 4](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf) of the
 second assessment
-   - [question 5](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_3_Initial_Work_Reflection.pdf) of the third assessment, and [question 1](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Prep.pdf) of the prep for the fourth assessment. 
-- I have demonstrated the ability to write clear, well-reasoned papers and reports in [Ada Lovelace : An Analysis of the Life of the Earliest
-Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer), [project proposal](https://github.com/rubambig/vigenere_psa/blob/master/docs/MTH-312-Semester-Project-Proposal.pdf), and [project final report](https://github.com/rubambig/vigenere_psa/wiki/Project-Report).
+   - [Question 5](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_3_Initial_Work_Reflection.pdf) of the third assessment
+   - [Question 1](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Prep.pdf) of the prep for the fourth assessment 
+   - [Revisions for the first assessment](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
+- I have demonstrated the ability to write clear, well-reasoned papers and reports in:
+   - [Ada Lovelace : An Analysis of the Life of the Earliest
+Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer)
+   - [Group project proposal](https://github.com/rubambig/vigenere_psa/blob/master/docs/MTH-312-Semester-Project-Proposal.pdf) 
+   - [Group project final report](https://github.com/rubambig/vigenere_psa/wiki/Project-Report)
 - Lastly, the [assessment reflections](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
  demonstrate errors in initial work as opportunities for improvement.
 The [revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf) provide cleaner answers to less than stellar initial work and contain minor oversights, if
