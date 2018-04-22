@@ -296,39 +296,25 @@ Target| Addressed in
 .      |            |
 **Mathematical Concepts** |        |
 MC 1, 2, 4, 5, 6, 7, 8, 9, 11 | Either [Assessment 1 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf) or [Assessment 1 Revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
-MC 3 | [Assessment 2 Revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf)  
-MC 4  | [Assessment]() 
-MC 5  | [Assessment]()
-MC 6  | [Assessment]()
-MC 7  | [Assessment]()
-MC 8  | [Assessment]()
-MC 9  | [Assessment]()
-MC 10  | [Assessment]()
-MC 11  | [Assessment]()
-MC 12  | [Assessment]()
-MC 13  | [Assessment]()
-MC 14  | [Assessment]()
-MC 15 | [Assessment]()
+MC 3, 10 | [Assessment 2 Revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf)  
+MC 12  | **We agreed that it would not be covered or assessed**
+MC 13  | [Assessment 2 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf)
+MC 14, 15  | [Assessment 4 Prep](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Prep.pdf)
 .      |            |
 **Cryptographic Skills** |        
-CS 1 | [Assessment]()  
-CS 2 | [Assessment]()
-CS 3 | [Assessment]()
-CS 4 | [Assessment]()
-CS 5 | [Assessment]()
-CS 6 | [Assessment]()
-CS 7 | [Assessment]()
-CS 8 | [Assessment]()
-CS 9 | [Assessment]()
-CS 10 | [Assessment]()
-CS 11 | [Assessment]()
-CS 12 | [Assessment]()
-CS 13 | [Assessment]()
-CS 14 | [Assessment]()
-CS 15 | [Assessment]()
+CS 1, 7, 9 | [Assessment 2 Revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf)  
+CS 2, 3 | [Assessment](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf)
+CS 4 | [Assessment 3 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_3_Initial_Work_Reflection.pdf)
+CS 5 | [Assessment 1 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf)
+CS 6, 10, 11 | [Assessment 4 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Initial_Work.pdf)
+CS 8 | **We agreed that it would not be covered or assessed**
+CS 12 | [Assessment 4 Prep](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Prep.pdf)
+CS 13 | **We agreed that it would not be covered or assessed**
+CS 14 | [Assessment 4 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Initial_Work.pdf)
+CS 15 | [Assessment 4 Revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Reflection_Revision.pdf)
 .      |            |
 **Cryptographic Concepts**|
-CC1  | [Assessment]()
-CC1  | [Assessment]()
-CC1  | [Assessment]()
-CC1  | [Assessment]()
+CC1  | **Assessed in previous portfolio meetings and class discussions**
+CC1  | **Assessed in previous portfolio meetings and class discussions**
+CC1  | **Assessed in previous portfolio meetings and class discussions**
+CC1  | **Assessed in previous portfolio meetings and class discussions**
