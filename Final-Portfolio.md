@@ -28,7 +28,7 @@ challenging problems independently. The evidence is as follows:
 Lovelace’s childhood to my knowledge from my issues course on Health Psychology.
    - In [question 6](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf) of the first in-class assessment, I develop the problem by showing the scaffolding for
 converting a number from base 16 to binary.
-   - In [question 9](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial_Work.pdf) of the first assessment and [questions 4 and 7](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) of the second assessment, I solve error prone
+   - In [question 9](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf) of the first assessment and [questions 4 and 7](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf) of the second assessment, I solve error prone
 problems such as the Vigenere cipher, repeated squaring and Affine Shift translation, and the
 Router cipher with minimal support.
    - In all [reading summaries](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#reading-assignments), I show adequate connections between our class and the real world. For
@@ -36,23 +36,23 @@ instance, the [continued secrecy of cryptographic advancements](https://github.c
 (Babbage in England) and 21st century (NSA in the USA).
 - I demonstrate advanced reasoning, a high level of intellectual curiosity, and mathematical thinking -
 with evidence as follows:
-   - In [question 7](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) of the second assessment, in an attempt to save computation time, I check whether the
+   - In [question 7](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf) of the second assessment, in an attempt to save computation time, I check whether the
 greatest common factor of 67 and 7 is 1 before proceeding to the algebraic operations to find the
 multiplicative inverse.
-   - In [question 4](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) and the [reflection](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Reflection_Revision.pdf) for the second assessment, I find the relevant characteristics of
+   - In [question 4](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf) and the [reflection](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf) for the second assessment, I find the relevant characteristics of
 repeated squaring by realizing that every exponent can be expressed as an addition of powers of 2
 and mark the relevant powers that are needed for the final answer.
    - In [Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer), I demonstrate high
 intellectual curiosity by providing a detailed, yet concise, paper on the life and contributions of Ada
 Lovelace to the computing field.
 - Except for minor organization flaws , I have shown the ability to write clear, correct, and well-organized
-solutions to problems as demonstrated by the [revisions for the first assessment](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection_Revision.pdf), [question 4](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf) of the
-second assessment, and [question 5](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_3_Initial_Work_Reflection.pdf) of the third assessment. Additionally, I have demonstrated the
+solutions to problems as demonstrated by the [revisions for the first assessment](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf), [question 4](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf) of the
+second assessment, and [question 5](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_3_Initial_Work_Reflection.pdf) of the third assessment. Additionally, I have demonstrated the
 ability to write clear, well-reasoned papers in [Ada Lovelace : An Analysis of the Life of the Earliest
-Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer) as well as the [project proposal](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/MTH-312-Semester-Project-Proposal.pdf).
-- Lastly, the [assessment reflections](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection_Revision.pdf)
+Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer) as well as the [project proposal](https://github.com/rubambig/vigenere_psa/blob/master/docs/MTH-312-Semester-Project-Proposal.pdf).
+- Lastly, the [assessment reflections](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
  demonstrate errors in initial work as opportunities for improvement.
-The [revisions](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Reflection_Revision.pdf) provide cleaner answers to less than stellar initial work and contain minor oversights, if
+The [revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf) provide cleaner answers to less than stellar initial work and contain minor oversights, if
 any
 
 ## Reading Assignments
@@ -255,18 +255,18 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 
 ## Assessments
 ### Assessment 1
-#### [Assessment 1 - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Initial_Work.pdf)
-#### [Assessment 1 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_1_Reflection_Revision.pdf)
+#### [Assessment 1 - Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf)
+#### [Assessment 1 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
 
 ### Assessment 2
-#### [Assessment 2 - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Initial_Work.pdf)
-#### [Assessment 2 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_2_Reflection_Revision.pdf)
+#### [Assessment 2 - Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Initial_Work.pdf)
+#### [Assessment 2 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/blob/masterblob/master/docs/Assessment_2_Reflection_Revision.pdf)
 
 ### Assessment 3
-#### [Assessment 3 - Initial Work + Reflection](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_3_Initial_Work_Reflection.pdf)
+#### [Assessment 3 - Initial Work + Reflection](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_3_Initial_Work_Reflection.pdf)
 
 ### Assessment 4 Prep
-#### [Assessment 4 Prep - Initial Work](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/Assessment_4_Prep.pdf)
+#### [Assessment 4 Prep - Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Prep.pdf)
 
 ### Assessment 4
 #### Assessment 4 - Initial Work
@@ -274,7 +274,7 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 #### Assessment 4 - Revision
 
 ## Semester Group Project
-### [Project Proposal](https://github.com/rubambig/vigenere_psa/tree/portfolio/docs/MTH-312-Semester-Project-Proposal.pdf)
+### [Project Proposal](https://github.com/rubambig/vigenere_psa/blob/master/docs/MTH-312-Semester-Project-Proposal.pdf)
 ### Project Source Code
 ### Project Final Report
 
