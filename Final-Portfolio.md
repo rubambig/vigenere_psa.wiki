@@ -289,3 +289,47 @@ Because most of the exercises were done in my notebook, I have attached them [he
 ### [Project Proposal](https://github.com/rubambig/vigenere_psa/blob/master/docs/MTH-312-Semester-Project-Proposal.pdf)
 ### [Project Source Code](https://github.com/rubambig/vigenere_psa)
 ### [Project Final Report](https://github.com/rubambig/vigenere_psa/wiki/Project-Report)
+
+## Learning Targets
+Target| Addressed in
+:--:|:---:|
+.      |            |
+**Mathematical Concepts** |        |
+MC 1, 2, 4, 5, 6, 7, 8, 9, 11 | Either [Assessment 1 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf) or [Assessment 1 Revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
+MC 2 | [Assessment 1 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf)
+MC 3 | [Assessment]()  
+MC 4  | [Assessment]() 
+MC 5  | [Assessment]()
+MC 6  | [Assessment]()
+MC 7  | [Assessment]()
+MC 8  | [Assessment]()
+MC 9  | [Assessment]()
+MC 10  | [Assessment]()
+MC 11  | [Assessment]()
+MC 12  | [Assessment]()
+MC 13  | [Assessment]()
+MC 14  | [Assessment]()
+MC 15 | [Assessment]()
+.      |            |
+**Cryptographic Skills** |        
+CS 1 | [Assessment]()  
+CS 2 | [Assessment]()
+CS 3 | [Assessment]()
+CS 4 | [Assessment]()
+CS 5 | [Assessment]()
+CS 6 | [Assessment]()
+CS 7 | [Assessment]()
+CS 8 | [Assessment]()
+CS 9 | [Assessment]()
+CS 10 | [Assessment]()
+CS 11 | [Assessment]()
+CS 12 | [Assessment]()
+CS 13 | [Assessment]()
+CS 14 | [Assessment]()
+CS 15 | [Assessment]()
+.      |            |
+**Cryptographic Concepts**|
+CC1  | [Assessment]()
+CC1  | [Assessment]()
+CC1  | [Assessment]()
+CC1  | [Assessment]()
