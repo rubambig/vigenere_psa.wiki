@@ -5,8 +5,10 @@ The Vigenère cipher, developed by Blaise de Vigenère in the 1523, is a poly-al
 
 ## 2. Public Service Project
 Because the general public uses applications on their smartphones and desktops on a daily basis, we explored that space to achieve our goal of introducing them to the Vigenère cipher. Specifically, we built a Java program that a user can launch and easily step through to learn about the encryption and decryption process of the Vigenère cipher. 
-The program features a simple graphical user interface illustrating the steps involved in selecting a cipher alphabet, using the key and enciphering a single letter or an entire string.
+The program features a simple graphical user interface, as shown in Fig. 1, that illustrates the steps involved in selecting a cipher alphabet, using the key and enciphering a single letter or an entire string.
 
+![](https://github.com/rubambig/vigenere_psa/blob/master/docs/Sample_Program_Run_GUI.PNG)
+*Fig. 1. Sample program run*
 ## 3. Design Documentation  
 
 ### 3.1. Model   
