@@ -269,13 +269,10 @@ The Code Book mentions briefly that Great Britain used an apparently unbreakable
 #### [Assessment 4 Prep - Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Prep.pdf)
 
 ### Assessment 4
-#### Assessment 4 - Initial Work
-#### Assessment 4 - Reflection
-#### Assessment 4 - Revision
+#### [Assessment 4 - Initial Work]https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_4_Initial_Work.pdf()
+#### [Assessment 4 - Reflection + Revision](https://github.com/rubambig/vigenere_psa/blob/masterblob/master/docs/Assessment_4_Reflection_Revision.pdf)
 
 ## Semester Group Project
 ### [Project Proposal](https://github.com/rubambig/vigenere_psa/blob/master/docs/MTH-312-Semester-Project-Proposal.pdf)
-### Project Source Code
-### Project Final Report
-
-
+### [Project Source Code](https://github.com/rubambig/vigenere_psa)
+### [Project Final Report](https://github.com/rubambig/vigenere_psa/wiki/Project-Report)
