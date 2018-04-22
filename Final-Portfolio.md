@@ -296,8 +296,7 @@ Target| Addressed in
 .      |            |
 **Mathematical Concepts** |        |
 MC 1, 2, 4, 5, 6, 7, 8, 9, 11 | Either [Assessment 1 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf) or [Assessment 1 Revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
-MC 2 | [Assessment 1 Initial Work](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Initial_Work.pdf)
-MC 3 | [Assessment]()  
+MC 3 | [Assessment 2 Revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf)  
 MC 4  | [Assessment]() 
 MC 5  | [Assessment]()
 MC 6  | [Assessment]()
