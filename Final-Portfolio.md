@@ -10,7 +10,7 @@
    - [Ada Lovelace : An Analysis of the Life of the Earliest Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer)
    - [Facebook Prediction Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#facebook-prediction-essay)
    - [Proximity Based Beacon Technology Essay](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#proximity-based-beacon-technology-essay)
-   - [Unbreakable Typex?](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#unbreakable-typex?)
+   - [Unbreakable Typex?](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#unbreakable-typex)
 4. [Assessments](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessments)
    - [Assessment 1](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-1)
    - [Assessment 2](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-2)
@@ -236,7 +236,7 @@ As a millennial in this rapidly evolving digital age, I am fully aware that my d
 
 [Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
 
-### Unbreakable Typex?
+### Unbreakable Typex
 
 #### Summary  
 The Code Book mentions briefly that Great Britain used an apparently unbreakable cipher, Typex, during World War II. However, no further details are provided explaining why it could not broken. In my exploration on the topic I found two interesting articles on the topic. 
