@@ -58,10 +58,11 @@ second assessment
 Computer Programmer](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#ada-lovelace-an-analysis-of-the-life-of-the-earliest-computer-programmer)
    - [Group project proposal](https://github.com/rubambig/vigenere_psa/blob/master/docs/MTH-312-Semester-Project-Proposal.pdf) 
    - [Group project final report](https://github.com/rubambig/vigenere_psa/wiki/Project-Report)
-- Lastly, the [assessment reflections](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
- demonstrate errors in initial work as opportunities for improvement.
-The [revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf) provide cleaner answers to less than stellar initial work and contain minor oversights, if
-any
+- Lastly, the [assessment reflections and provisional portfolios](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_1_Reflection_Revision.pdf)
+ demonstrate errors in initial work as opportunities for improvement with evidence as follows:
+   - The [revisions](https://github.com/rubambig/vigenere_psa/blob/master/docs/Assessment_2_Reflection_Revision.pdf) provide cleaner answers to less than stellar initial work and contain minor oversights, if
+any.
+   - The instructor comments/suggestions from the [fourth provisional portfolio](https://github.com/rubambig/vigenere_psa/blob/master/docs/GR_Provisional_Portfolio_Review_4_Commented.pdf) informed the improved layout of the final portfolio.
 
 ## Reading Assignments
 ### Introduction
