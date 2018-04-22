@@ -20,6 +20,7 @@
    - [Assessment 4](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#assessment-4)
 6. [Semester Group Project](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#semester-group-project)
 
+7. [Table of Learning Targets](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#learning-targets)
 ## Self Assessment
 - Based on my assessment of my provisional portfolio, I demonstrate proficiency in class outcomes at the
 A level.
@@ -290,6 +291,8 @@ Because most of the exercises were done in my notebook, I have attached them [he
 ### [Project Source Code](https://github.com/rubambig/vigenere_psa)
 ### [Project Final Report](https://github.com/rubambig/vigenere_psa/wiki/Project-Report)
 
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
+
 ## Learning Targets
 Target| Addressed in
 :--:|:---:|
@@ -318,3 +321,4 @@ CC1  | **Assessed in previous portfolio meetings and class discussions**
 CC1  | **Assessed in previous portfolio meetings and class discussions**
 CC1  | **Assessed in previous portfolio meetings and class discussions**
 CC1  | **Assessed in previous portfolio meetings and class discussions**
+[Back to table of contents](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#contents)
