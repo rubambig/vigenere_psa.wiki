@@ -1,3 +1,6 @@
+# A Crash-course on Cryptography and Privacy
+
+### Gloire Rubambiza, April 22, 2018
 # Contents
 1. [Self Assessment](https://github.com/rubambig/vigenere_psa/wiki/Final-Portfolio#self-assessment)
 
@@ -199,7 +202,7 @@ Psychological theory provides an explanation for children raised in families wit
 #### 2.	Charles Babbage and the Difference Engines.
 
 ##### 2.1. Life as Lady Lovelace  
-Ada began collaborating with Charles Babbage on a translation project when she was in her mid-twenties and married to William King, Lord Lovelace [1]. It is surprising that, in Victorian England, William was not intimated by an intellectually superior wife and had no issue with Ada working with Charles Babbage. In fact, the Babbages and Lovelaces eventually became close family friends. 
+Ada began collaborating with Charles Babbage on a translation project when she was in her mid-twenties and married to William King, Lord Lovelace [1]. It is surprising that, in Victorian England, William was not intimidated by an intellectually superior wife and had no issue with Ada working with Charles Babbage. In fact, the Babbages and Lovelaces eventually became close family friends. 
 
 ##### 2.2. Generalized Contributions  
 The pioneering collaboration between Ada and Charles began as a translation of a paper describing the function and theory of Charles’ Analytical engine written by L. F. Menebrea, an Italian Mathematician and ambassador to France. Ada translated the paper from French to English.  
